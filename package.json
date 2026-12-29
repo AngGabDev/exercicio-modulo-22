@@ -1,5 +1,15 @@
 {
+"scripts": {
+  "test": "npm run cy:run",
+  "start": "npx serverest",
+  "cy:run": "npx cypress run",
+  "cy:run-ci": "start-server-and-test start-server http://localhost:8080 test",
+  "cy:report": "npx mochawesome-merge ./mochawesome-report/*.json -o./mochawesome-report/result.json"
+},
+
   "dependencies": {
-    "cypress": "^14.5.3"
+    "cypress": "^16.2.1",
+    "mochawesome": "^8.1.1",
+    "start-server-and-test": "^3.0.13"
   }
 }
