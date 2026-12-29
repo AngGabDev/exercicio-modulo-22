@@ -1,0 +1,110 @@
+{
+  "stats": {
+    "suites": 1,
+    "tests": 1,
+    "passes": 0,
+    "pending": 0,
+    "failures": 1,
+    "start": "2026-12-29T18:51:01.814Z",
+    "end": "2026-12-29T18:51:16.144Z",
+    "duration": 14330,
+    "testsRegistered": 1,
+    "passPercent": 0,
+    "pendingPercent": 0,
+    "other": 0,
+    "hasOther": false,
+    "skipped": 0,
+    "hasSkipped": false
+  },
+  "results": [
+    {
+      "uuid": "d015b17a-6920-4065-8524-7689d5a8d8a6",
+      "title": "",
+      "fullFile": "cypress\\e2e\\testeExercicio22.cy.js",
+      "file": "cypress\\e2e\\testeExercicio22.cy.js",
+      "beforeHooks": [],
+      "afterHooks": [],
+      "tests": [],
+      "suites": [
+        {
+          "uuid": "428d45e7-26e5-47f2-a722-91e344653877",
+          "title": "Teste de login com pageObjects",
+          "fullFile": "",
+          "file": "",
+          "beforeHooks": [],
+          "afterHooks": [],
+          "tests": [
+            {
+              "title": "Deve fazer uma compra com sucesso",
+              "fullTitle": "Teste de login com pageObjects Deve fazer uma compra com sucesso",
+              "timedOut": null,
+              "duration": 9454,
+              "state": "failed",
+              "speed": null,
+              "pass": false,
+              "fail": true,
+              "pending": false,
+              "context": null,
+              "code": "cy.login(email, senha);\nhomePage.openMenu('Browse');\ncy.compra(3);\ncy.get('[data-testid=\"goBackHome\"]').should('contain', 'Go Back Home');",
+              "err": {
+                "message": "CypressError: Timed out retrying after 4050ms: `cy.click()` failed because this element is not visible:\n\n`<a href=\"/Tab/Browse\" dir=\"auto\" role=\"link\" class=\"css-146c3p1 r-6koalj r-1awozwy r-13awgt0 r-18u37iz r-1777fci r-1loqt21\" style=\"background-color: rgba(0, 0, 0, 0);\">...</a>`\n\nThis element `<a.css-146c3p1.r-6koalj.r-1awozwy.r-13awgt0.r-18u37iz.r-1777fci.r-1loqt21>` is not visible per `Element.checkVisibility()`. Computed: `display: flex`, `visibility: visible`, `opacity: 1`, `content-visibility: visible`.\n\nFix this problem, or use `{force: true}` to disable error checking.\n\nhttps://on.cypress.io/element-cannot-be-interacted-with",
+                "estack": "CypressError: Timed out retrying after 4050ms: `cy.click()` failed because this element is not visible:\n\n`<a href=\"/Tab/Browse\" dir=\"auto\" role=\"link\" class=\"css-146c3p1 r-6koalj r-1awozwy r-13awgt0 r-18u37iz r-1777fci r-1loqt21\" style=\"background-color: rgba(0, 0, 0, 0);\">...</a>`\n\nThis element `<a.css-146c3p1.r-6koalj.r-1awozwy.r-13awgt0.r-18u37iz.r-1777fci.r-1loqt21>` is not visible per `Element.checkVisibility()`. Computed: `display: flex`, `visibility: visible`, `opacity: 1`, `content-visibility: visible`.\n\nFix this problem, or use `{force: true}` to disable error checking.\n\nhttps://on.cypress.io/element-cannot-be-interacted-with\n    at runVisibilityCheck (https://lojaebac.ebaconline.art.br/__cypress/runner/cypress_runner.js:162130:58)\n    at Object.isVisible (https://lojaebac.ebaconline.art.br/__cypress/runner/cypress_runner.js:162141:10)\n    at runAllChecks (https://lojaebac.ebaconline.art.br/__cypress/runner/cypress_runner.js:113543:28)\n    at retryActionability (https://lojaebac.ebaconline.art.br/__cypress/runner/cypress_runner.js:113621:16)\n    at tryCatcher (https://lojaebac.ebaconline.art.br/__cypress/runner/cypress_runner.js:1780:23)\n    at Promise.attempt.Promise.try (https://lojaebac.ebaconline.art.br/__cypress/runner/cypress_runner.js:4288:29)\n    at whenStable (https://lojaebac.ebaconline.art.br/__cypress/runner/cypress_runner.js:160828:70)\n    at <unknown> (https://lojaebac.ebaconline.art.br/__cypress/runner/cypress_runner.js:160728:14)\n    at tryCatcher (https://lojaebac.ebaconline.art.br/__cypress/runner/cypress_runner.js:1780:23)\n    at Promise._settlePromiseFromHandler (https://lojaebac.ebaconline.art.br/__cypress/runner/cypress_runner.js:1492:31)\n    at Promise._settlePromise (https://lojaebac.ebaconline.art.br/__cypress/runner/cypress_runner.js:1549:18)\n    at Promise._settlePromise0 (https://lojaebac.ebaconline.art.br/__cypress/runner/cypress_runner.js:1594:10)\n    at Promise._settlePromises (https://lojaebac.ebaconline.art.br/__cypress/runner/cypress_runner.js:1674:18)\n    at Promise._fulfill (https://lojaebac.ebaconline.art.br/__cypress/runner/cypress_runner.js:1618:18)\n    at <unknown> (https://lojaebac.ebaconline.art.br/__cypress/runner/cypress_runner.js:5423:46)\nFrom Your Spec Code:\n    at Object.openMenu (webpack:///./cypress/support/pages/home.page.js:5:47)\n    at Context.eval (webpack:///./cypress/e2e/testeExercicio22.cy.js:27:17)",
+                "diff": null
+              },
+              "uuid": "1d7d95a4-07bc-4c14-b18f-742d216d1611",
+              "parentUUID": "428d45e7-26e5-47f2-a722-91e344653877",
+              "isHook": false,
+              "skipped": false
+            }
+          ],
+          "suites": [],
+          "passes": [],
+          "failures": [
+            "1d7d95a4-07bc-4c14-b18f-742d216d1611"
+          ],
+          "pending": [],
+          "skipped": [],
+          "duration": 9454,
+          "root": false,
+          "rootEmpty": false,
+          "_timeout": 2000
+        }
+      ],
+      "passes": [],
+      "failures": [],
+      "pending": [],
+      "skipped": [],
+      "duration": 0,
+      "root": true,
+      "rootEmpty": true,
+      "_timeout": 2000
+    }
+  ],
+  "meta": {
+    "mocha": {
+      "version": "7.2.0"
+    },
+    "mochawesome": {
+      "options": {
+        "quiet": false,
+        "reportFilename": "index.html",
+        "saveHtml": true,
+        "saveJson": true,
+        "consoleReporter": "spec",
+        "useInlineDiffs": false,
+        "code": true
+      },
+      "version": "8.1.1"
+    },
+    "marge": {
+      "options": {
+        "reportDir": "mochawesome-report",
+        "overwrite": "false",
+        "reportFilename": "index.html",
+        "html": "true",
+        "json": "true"
+      },
+      "version": "6.3.2"
+    }
+  }
+}
